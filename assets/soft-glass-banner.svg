@@ -1,0 +1,151 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="330" viewBox="0 0 1200 330">
+
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F6FA"/>
+      <stop offset="100%" stop-color="#E4EAF5"/>
+    </linearGradient>
+
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#454054"/>
+      <stop offset="100%" stop-color="#292638"/>
+    </linearGradient>
+
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".75"/>
+      <stop offset="100%" stop-color="#B9A8DC" stop-opacity=".18"/>
+    </linearGradient>
+
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B8A6D8"/>
+      <stop offset="100%" stop-color="#8F9FCB"/>
+    </linearGradient>
+
+    <radialGradient id="orb">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity=".9"/>
+      <stop offset="60%" stop-color="#B8A6D8" stop-opacity=".55"/>
+      <stop offset="100%" stop-color="#8F9FCB" stop-opacity=".08"/>
+    </radialGradient>
+
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12"/>
+      <feOffset dy="8"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope=".16"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Main background -->
+  <rect width="1200" height="330" rx="26" fill="url(#background)"/>
+
+  <!-- Dark editorial panel -->
+  <rect x="18" y="18" width="1164" height="294"
+        rx="22" fill="url(#panel)"/>
+
+  <!-- Soft ambient light -->
+  <circle cx="1020" cy="145" r="190" fill="#8F9FCB" opacity=".12"/>
+  <circle cx="920" cy="230" r="125" fill="#B8A6D8" opacity=".10"/>
+
+  <!-- Decorative grid -->
+  <g stroke="#FFFFFF" stroke-opacity=".07" stroke-width="1">
+    <path d="M700 45 H1140"/>
+    <path d="M700 90 H1140"/>
+    <path d="M700 135 H1140"/>
+    <path d="M700 180 H1140"/>
+    <path d="M700 225 H1140"/>
+    <path d="M700 270 H1140"/>
+    <path d="M745 35 V285"/>
+    <path d="M835 35 V285"/>
+    <path d="M925 35 V285"/>
+    <path d="M1015 35 V285"/>
+    <path d="M1105 35 V285"/>
+  </g>
+
+  <!-- Abstract glass shapes -->
+  <circle cx="1000" cy="150" r="105"
+          fill="url(#orb)" opacity=".72"/>
+
+  <circle cx="1000" cy="150" r="105"
+          fill="none" stroke="#FFFFFF"
+          stroke-opacity=".45" stroke-width="1.5"/>
+
+  <ellipse cx="1000" cy="150" rx="155" ry="43"
+           transform="rotate(-24 1000 150)"
+           fill="none" stroke="url(#accent)"
+           stroke-width="2" stroke-opacity=".75"/>
+
+  <ellipse cx="1000" cy="150" rx="180" ry="60"
+           transform="rotate(-24 1000 150)"
+           fill="none" stroke="#FFFFFF"
+           stroke-width="1" stroke-opacity=".2"/>
+
+  <rect x="820" y="65" width="100" height="100" rx="22"
+        fill="url(#glass)" stroke="#FFFFFF"
+        stroke-opacity=".4" transform="rotate(18 870 115)"
+        filter="url(#shadow)"/>
+
+  <rect x="1065" y="195" width="58" height="58" rx="16"
+        fill="url(#glass)" stroke="#FFFFFF"
+        stroke-opacity=".35" transform="rotate(-15 1094 224)"/>
+
+  <!-- Left typography -->
+  <g font-family="Manrope, Arial, sans-serif">
+    <text x="78" y="76"
+          fill="#B8A6D8"
+          font-size="13"
+          font-weight="600"
+          letter-spacing="4">
+      PROCESS &amp; DATA JOURNEY
+    </text>
+
+    <text x="76" y="145"
+          fill="#F7F6FA"
+          font-size="53"
+          font-weight="700"
+          letter-spacing="-2">
+      Mateus Souza
+    </text>
+
+    <text x="80" y="188"
+          fill="#D8CFE8"
+          font-size="21"
+          font-weight="600">
+      Process Analyst
+    </text>
+
+    <text x="80" y="220"
+          fill="#B8A6D8"
+          font-size="18">
+      Transitioning into Data Analytics
+    </text>
+
+    <text x="80" y="266"
+          fill="#C7C3D1"
+          font-size="14">
+      Understanding processes. Exploring data. Creating insights.
+    </text>
+  </g>
+
+  <!-- Bottom accent -->
+  <rect x="80" y="286" width="420" height="2"
+        rx="1" fill="#FFFFFF" opacity=".16"/>
+
+  <rect x="80" y="286" width="145" height="2"
+        rx="1" fill="url(#accent)"/>
+
+  <!-- Small data labels -->
+  <g font-family="monospace" font-size="10"
+     letter-spacing="1.5" fill="#D8CFE8" opacity=".75">
+    <text x="790" y="278">PROCESS</text>
+    <text x="900" y="278">DATA</text>
+    <text x="975" y="278">INSIGHTS</text>
+  </g>
+
+</svg>
