@@ -3,7 +3,7 @@
 <img src="./assets/soft-glass-banner.svg" width="100%" alt="Mateus Souza | Process Analyst transitioning into Data Analytics"/>
 
 <br/>
-
+<p></p>
 <a href="https://www.linkedin.com/in/m-souzadl/">
   <img src="https://img.shields.io/badge/LinkedIn-343142?style=flat-square&logo=linkedin&logoColor=E9E3F2" alt="LinkedIn"/>
 </a>
@@ -13,11 +13,6 @@
 <a href="https://www.instagram.com/m.souzadl/">
   <img src="https://img.shields.io/badge/Instagram-343142?style=flat-square&logo=instagram&logoColor=E9E3F2" alt="Instagram"/>
 </a>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/PROCESS_ANALYST-8F9FCB?style=flat-square&labelColor=E9E3F2&color=8F9FCB" alt="Process Analyst"/>
-<img src="https://img.shields.io/badge/DATA_ANALYTICS-756394?style=flat-square&labelColor=E9E3F2&color=756394" alt="Data Analytics"/>
 
 </div>
 
@@ -103,68 +98,3 @@ Sou Analista de Processos em transição para a área de Análise de Dados, cone
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="32" alt="JavaScript"/>
 </p>
 
-<sub>Technologies and tools reflect my current learning and development journey.</sub>
-<br/>
-<sub>As tecnologias e ferramentas representam meu atual processo de aprendizado e desenvolvimento.</sub>
-
----
-
-## 04 / Selected Work · Projetos
-
-**EN**
-
-I'm building a portfolio of practical projects focused on process analysis, data exploration, visualization and business problem-solving.
-
-**PT**
-
-Estou construindo um portfólio de projetos práticos com foco em análise de processos, exploração de dados, visualização e resolução de problemas de negócio.
-
-<div align="center">
-
-<a href="https://github.com/MateusSouzadel?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-756394?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories"/>
-</a>
-
-</div>
-
----
-
-## 05 / GitHub Overview · Visão Geral
-
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=MateusSouzadel&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=F7F6FA&title_color=62527E&icon_color=8F9FCB&text_color=343142&border_color=E5E0ED" alt="GitHub Statistics"/>
-
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MateusSouzadel&layout=compact&hide_border=true&bg_color=F7F6FA&title_color=62527E&text_color=343142&border_color=E5E0ED" alt="Most Used Languages"/>
-
-</div>
-
----
-
-## 06 / Let's Connect · Vamos Conversar
-
-**EN**
-
-I'm open to connecting with professionals, exchanging knowledge and exploring opportunities related to processes, business and data analytics.
-
-**PT**
-
-Estou aberto a conexões, troca de conhecimentos e oportunidades relacionadas a processos, negócios e análise de dados.
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/m-souzadl/">
-  <img src="https://img.shields.io/badge/LET'S_CONNECT-343142?style=for-the-badge&logo=linkedin&logoColor=E9E3F2" alt="Connect on LinkedIn"/>
-</a>
-
-<br/><br/>
-
-<sub>Understanding processes. Exploring data. Creating insights.</sub>
-<br/>
-<sub>Entendendo processos. Explorando dados. Gerando insights.</sub>
-
-<br/><br/>
-
-<code>PROCESS ANALYST → DATA ANALYTICS</code>
-
-</div>
