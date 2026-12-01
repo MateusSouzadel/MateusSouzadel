@@ -87,7 +87,7 @@ Sou Analista de Processos em transição para a área de Análise de Dados, cone
 **Data & Analytics**
 
 <p>
-  <img src="https://img.shields.io/badge/Python-Exploring- E9E3F2?style=flat-square&logo=python&logoColor=756394" alt="Python"/>
+  <img src="https://img.shields.io/badge/Python-Exploring-E9E3F2?style=flat-square&logo=python&logoColor=756394" alt="Python"/>
   <img src="https://img.shields.io/badge/SQL-Learning-E9E3F2?style=flat-square&logo=postgresql&logoColor=756394" alt="SQL"/>
   <img src="https://img.shields.io/badge/Power%20BI-Exploring-E9E3F2?style=flat-square&logo=powerbi&logoColor=756394" alt="Power BI"/>
   <img src="https://img.shields.io/badge/Pandas-Exploring-E9E3F2?style=flat-square&logo=pandas&logoColor=756394" alt="Pandas"/>
